@@ -1,8 +1,9 @@
 # OneDrive connector for KIAgent
 
-Indexes your Microsoft OneDrive into your local KIAgent digital memory: files
+Indexes your Microsoft OneDrive into your local [KIAgent](https://localkiagent.com/) digital memory: files
 under the folders you pick are downloaded and extracted or OCR'd by the
 platform, kept in sync automatically via Microsoft Graph's delta feed.
+[Connect KIAgent to Claude or ChatGPT](https://localkiagent.com/connect).
 
 ## Install
 
